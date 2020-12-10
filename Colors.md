@@ -1,0 +1,1 @@
+![Colors palette](https://github.com/silviadlc/TripCount/blob/silvia/documentation/Colors.png)
