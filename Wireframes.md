@@ -1,8 +1,8 @@
-### LANDING PAGE/tree/main/Documentation/wireframes
+### LANDING PAGE
 ![Landing Page](https://github.com/silviadlc/TripCount/blob/main/Documentation/wireframes/landing_page.jpg)
 
 ### LOGIN
-![Login](https://github.com/silviadlc/TripCount/tree/main/Documentation/wireframes/login.jpg)
+![Login](https://github.com/silviadlc/TripCount/blob/main/Documentation/wireframes/login.jpg)
 
 ### REGISTER
 ![Register](https://github.com/silviadlc/TripCount/blob/main/Documentation/wireframes/register.jpg)
