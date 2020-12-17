@@ -10,4 +10,4 @@
 
 **Deep Blue:** #01068C; (main menus)
 
-![Colors palette](https://github.com/silviadlc/TripCount/blob/silvia/documentation/Colors.png)
+![Colors palette](https://github.com/silviadlc/TripCount/blob/main/Documentation/alerts/Colors.png)
